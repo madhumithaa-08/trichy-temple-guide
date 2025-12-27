@@ -1,0 +1,43 @@
+{
+  "name": "Trichy Temple Guide",
+  "version": "1.0.0",
+  "description": "A local cultural assistant for Trichy temple visits",
+  
+  "data": {
+    "templeDataPath": "./src/data/temple-data.json",
+    "culturalDataPath": "./src/data/cultural-data.json",
+    "enableDataValidation": true
+  },
+  
+  "visualRecognition": {
+    "maxImageSize": 10485760,
+    "supportedFormats": ["jpg", "jpeg", "png"],
+    "ocrLanguages": ["tam", "eng"],
+    "confidenceThreshold": 0.7
+  },
+  
+  "search": {
+    "maxResults": 20,
+    "fuzzyMatchThreshold": 0.6,
+    "enablePhoneticSearch": true
+  },
+  
+  "recommendations": {
+    "maxRecommendations": 10,
+    "defaultTimeHours": 4,
+    "routeOptimizationEnabled": true
+  },
+  
+  "logging": {
+    "level": "info",
+    "enableConsoleOutput": true,
+    "enableFileOutput": false,
+    "logFilePath": "temple-guide.log"
+  },
+  
+  "cli": {
+    "promptTimeout": 30000,
+    "enableColors": true,
+    "enableProgressBars": true
+  }
+}

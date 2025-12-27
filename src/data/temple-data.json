@@ -1,0 +1,266 @@
+{
+  "temples": [
+    {
+      "id": "srirangam",
+      "name": {
+        "english": "Srirangam Temple",
+        "tamil": "ஸ்ரீரங்கம் கோவில்",
+        "pronunciation": "Shree-ran-gam"
+      },
+      "location": {
+        "address": "Srirangam, Tiruchirappalli, Tamil Nadu 620006",
+        "coordinates": { "lat": 10.8624, "lng": 78.6918 },
+        "distanceFromJunction": 8
+      },
+      "significance": {
+        "deity": "Lord Vishnu (Sri Ranganathaswamy)",
+        "category": "major",
+        "specialFeatures": [
+          "World's largest functioning Hindu temple complex",
+          "7 concentric walls (prakarams)",
+          "21 gopurams",
+          "Dedicated to Lord Vishnu"
+        ],
+        "culturalImportance": 10
+      },
+      "visitingInfo": {
+        "timings": { "open": "06:00", "close": "21:00", "breaks": ["12:00-16:00"] },
+        "bestTimes": ["06:00-08:00", "18:00-20:00"],
+        "physicalRequirements": {
+          "steps": 50,
+          "walkingDistance": 2000,
+          "accessibility": "moderate"
+        }
+      },
+      "cultural": {
+        "etiquette": [
+          "Remove footwear before entering",
+          "Maintain silence in sanctum sanctorum",
+          "No photography in inner areas",
+          "Follow queue system during festivals"
+        ],
+        "dressCode": {
+          "men": ["Dhoti preferred", "Shirt optional in inner sanctum"],
+          "women": ["Saree or salwar", "Cover shoulders", "Traditional attire preferred"]
+        },
+        "rituals": [
+          { "name": "Abhishekam", "time": "06:00", "significance": "Sacred bathing of deity" },
+          { "name": "Sahasranama", "time": "08:00", "significance": "Chanting of 1000 names" }
+        ],
+        "festivals": [
+          { "name": "Vaikunta Ekadasi", "period": "December/January", "significance": "Biggest festival, gates of heaven open" },
+          { "name": "Brahmotsavam", "period": "March/April", "significance": "10-day grand celebration" }
+        ]
+      },
+      "practical": {
+        "transportation": [
+          { "mode": "Auto from Junction", "cost": 50, "duration": "15 minutes" },
+          { "mode": "Bus #1 from Central Bus Stand", "cost": 10, "duration": "20 minutes" }
+        ],
+        "prasadam": [
+          { "item": "Puliyodarai", "significance": "Tamarind rice blessed by deity", "availability": "Daily after morning prayers" },
+          { "item": "Sweet Pongal", "significance": "Traditional sweet offering", "availability": "Festival days" }
+        ],
+        "nearbyFood": [
+          { "name": "Sangeetha Restaurant", "specialty": "Pure vegetarian South Indian", "distance": 500 },
+          { "name": "Annapoorna", "specialty": "Traditional South Indian meals", "distance": 300 }
+        ]
+      }
+    },
+    {
+      "id": "rockfort",
+      "name": {
+        "english": "Rockfort Ganesh Temple",
+        "tamil": "உச்சி பிள்ளையார் கோவில்",
+        "pronunciation": "Uch-chi Pil-lai-yaar"
+      },
+      "location": {
+        "address": "Rockfort, Tiruchirappalli, Tamil Nadu 620001",
+        "coordinates": { "lat": 10.8155, "lng": 78.6856 },
+        "distanceFromJunction": 1
+      },
+      "significance": {
+        "deity": "Lord Ganesha (Ucchi Pillayar)",
+        "category": "major",
+        "specialFeatures": [
+          "344 steps carved into ancient rock",
+          "Panoramic city view",
+          "Only Ganesh temple on rock formation",
+          "Ancient rock-cut architecture"
+        ],
+        "culturalImportance": 9
+      },
+      "visitingInfo": {
+        "timings": { "open": "05:30", "close": "20:00" },
+        "bestTimes": ["05:30-07:00", "18:00-20:00"],
+        "physicalRequirements": {
+          "steps": 344,
+          "walkingDistance": 500,
+          "accessibility": "challenging"
+        }
+      },
+      "cultural": {
+        "etiquette": [
+          "Remove footwear at base",
+          "Carry water bottle",
+          "Help elderly visitors",
+          "No littering on steps"
+        ],
+        "dressCode": {
+          "men": ["Comfortable clothing", "Avoid shorts", "Wear proper footwear"],
+          "women": ["Comfortable saree or salwar", "Avoid high heels", "Carry dupatta"]
+        },
+        "rituals": [
+          { "name": "Morning Aarti", "time": "06:00", "significance": "Dawn prayers to Lord Ganesha" },
+          { "name": "Evening Aarti", "time": "19:00", "significance": "Evening prayers with city lights view" }
+        ],
+        "festivals": [
+          { "name": "Vinayaka Chaturthi", "period": "August/September", "significance": "Lord Ganesha's birthday celebration" }
+        ]
+      },
+      "practical": {
+        "transportation": [
+          { "mode": "Walking from Junction", "cost": 0, "duration": "10 minutes" },
+          { "mode": "Auto from Junction", "cost": 30, "duration": "5 minutes" }
+        ],
+        "prasadam": [
+          { "item": "Modak", "significance": "Lord Ganesha's favorite sweet", "availability": "Daily and special occasions" },
+          { "item": "Coconut Laddu", "significance": "Traditional offering", "availability": "Festival days" }
+        ],
+        "nearbyFood": [
+          { "name": "Bhimas Paradise", "specialty": "Filter coffee and snacks", "distance": 200 },
+          { "name": "Shri Sangeethas", "specialty": "South Indian breakfast", "distance": 150 }
+        ]
+      }
+    },
+    {
+      "id": "thiruvanaikaval",
+      "name": {
+        "english": "Jambukeswarar Temple",
+        "tamil": "திருவானைக்காவல் கோவில்",
+        "pronunciation": "Thiru-va-nai-ka-val"
+      },
+      "location": {
+        "address": "Thiruvanaikaval, Tiruchirappalli, Tamil Nadu 620005",
+        "coordinates": { "lat": 10.8505, "lng": 78.7047 },
+        "distanceFromJunction": 7
+      },
+      "significance": {
+        "deity": "Lord Shiva (Jambukeswarar)",
+        "category": "major",
+        "specialFeatures": [
+          "One of Pancha Bhoota Sthalams (water element)",
+          "Underground water spring",
+          "Represents water element",
+          "Ancient Dravidian architecture"
+        ],
+        "culturalImportance": 9
+      },
+      "visitingInfo": {
+        "timings": { "open": "06:00", "close": "20:00", "breaks": ["11:00-16:00"] },
+        "bestTimes": ["06:00-11:00", "16:00-20:00"],
+        "physicalRequirements": {
+          "steps": 25,
+          "walkingDistance": 800,
+          "accessibility": "easy"
+        }
+      },
+      "cultural": {
+        "etiquette": [
+          "Remove footwear before entering",
+          "Respect the sacred water spring",
+          "No photography near sanctum",
+          "Maintain devotional atmosphere"
+        ],
+        "dressCode": {
+          "men": ["Traditional dhoti preferred", "Upper cloth optional in inner sanctum"],
+          "women": ["Saree or traditional dress", "Cover head near sanctum", "Avoid western wear"]
+        },
+        "rituals": [
+          { "name": "Abhishekam with Cauvery water", "time": "07:00", "significance": "Sacred bathing with holy river water" },
+          { "name": "Evening Aarti", "time": "18:30", "significance": "Evening prayers to Lord Shiva" }
+        ],
+        "festivals": [
+          { "name": "Shivaratri", "period": "February/March", "significance": "Great night of Lord Shiva" },
+          { "name": "Panguni Uthiram", "period": "March/April", "significance": "Divine marriage celebration" }
+        ]
+      },
+      "practical": {
+        "transportation": [
+          { "mode": "Auto from city center", "cost": 80, "duration": "20 minutes" },
+          { "mode": "City bus", "cost": 15, "duration": "30 minutes" }
+        ],
+        "prasadam": [
+          { "item": "Panchamirtham", "significance": "Five-nectar divine offering", "availability": "Daily after morning abhishekam" },
+          { "item": "Vibhuti prasadam", "significance": "Sacred ash blessed by Lord Shiva", "availability": "Always available" }
+        ],
+        "nearbyFood": [
+          { "name": "Local tea stalls", "specialty": "Traditional South Indian snacks", "distance": 100 },
+          { "name": "Annapoorna branch", "specialty": "Vegetarian meals", "distance": 500 }
+        ]
+      }
+    }
+  ],
+  "culturalContext": {
+    "terms": [
+      { "tamil": "கோவில்", "english": "Temple", "pronunciation": "Ko-vil", "usage": "General term for Hindu temple" },
+      { "tamil": "கோபுரம்", "english": "Gopuram", "pronunciation": "Go-pu-ram", "usage": "Temple tower with intricate carvings" },
+      { "tamil": "பிரகாரம்", "english": "Prakaram", "pronunciation": "Pra-ka-ram", "usage": "Concentric walls around temple" },
+      { "tamil": "தரிசனம்", "english": "Darshan", "pronunciation": "Dar-shan", "usage": "Viewing the deity" },
+      { "tamil": "பிரசாதம்", "english": "Prasadam", "pronunciation": "Pra-sa-dam", "usage": "Sacred food offering" },
+      { "tamil": "அர்ச்சனை", "english": "Archana", "pronunciation": "Ar-cha-na", "usage": "Special prayer with name chanting" }
+    ],
+    "etiquette": [
+      {
+        "category": "General Temple Behavior",
+        "rules": [
+          "Remove footwear before entering temple premises",
+          "Maintain silence in sanctum sanctorum",
+          "Follow queue system during crowded times",
+          "Do not point feet towards deity"
+        ],
+        "reasoning": "Shows respect to the divine and maintains sanctity"
+      },
+      {
+        "category": "Dress Code",
+        "rules": [
+          "Men: Traditional dhoti preferred, avoid shorts",
+          "Women: Saree or salwar, cover shoulders and head",
+          "Avoid leather items inside temple",
+          "Remove caps and hats"
+        ],
+        "reasoning": "Traditional attire shows cultural respect and devotion"
+      }
+    ],
+    "festivals": [
+      {
+        "name": "Vaikunta Ekadasi",
+        "temples": ["srirangam"],
+        "dates": "December/January",
+        "significance": "Gates of heaven open, major Vishnu festival",
+        "crowdLevel": "extreme"
+      },
+      {
+        "name": "Brahmotsavam",
+        "temples": ["srirangam"],
+        "dates": "March/April",
+        "significance": "10-day grand celebration with processions",
+        "crowdLevel": "high"
+      },
+      {
+        "name": "Vinayaka Chaturthi",
+        "temples": ["rockfort"],
+        "dates": "August/September",
+        "significance": "Lord Ganesha's birthday",
+        "crowdLevel": "high"
+      },
+      {
+        "name": "Shivaratri",
+        "temples": ["thiruvanaikaval"],
+        "dates": "February/March",
+        "significance": "Great night of Lord Shiva",
+        "crowdLevel": "high"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+#!/usr/bin/env node
+
+/**
+ * Trichy Temple Guide CLI Binary
+ * Entry point for the command-line application
+ */
+
+const path = require('path');
+
+// Determine if we're running from source or built distribution
+const isBuilt = require('fs').existsSync(path.join(__dirname, '../dist'));
+const entryPoint = isBuilt 
+  ? path.join(__dirname, '../dist/index.js')
+  : path.join(__dirname, '../src/index.ts');
+
+if (isBuilt) {
+  // Running from built distribution
+  require(entryPoint);
+} else {
+  // Running from source - use ts-node for development
+  try {
+    require('ts-node/register');
+    require(entryPoint);
+  } catch (error) {
+    console.error('Error: ts-node is required for development mode.');
+    console.error('Please install it with: npm install -g ts-node');
+    console.error('Or build the project first with: npm run build');
+    process.exit(1);
+  }
+}

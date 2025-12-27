@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Auto Update Requirements",
+  "description": "Automatically updates requirements.md whenever files are added, modified, or deleted to keep documentation in sync with codebase changes",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file has been changed in the project. Please review the changes and update the requirements.md file accordingly to ensure it stays current with the project's actual requirements and dependencies. Consider what new requirements might be needed or what existing requirements might no longer be relevant based on the file changes."
+  }
+}
